@@ -9,6 +9,11 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/gmassello/hindsight/actions/workflows/ci.yml"><img src="https://github.com/gmassello/hindsight/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT">
+</p>
+
+<p align="center">
   <a href="https://youtu.be/y04gl1faens"><b>Video</b></a> ·
   <a href="https://gmassello.github.io/hindsight/"><b>Live demo</b></a> ·
   <a href="#the-workflow-as-a-portable-skill"><b>Install the Skill</b></a> ·
