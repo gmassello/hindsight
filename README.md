@@ -31,6 +31,11 @@
   <img src="https://img.shields.io/badge/write--back-verified%20via%20GraphQL-e39a3c?style=flat-square" alt="Write-back verified through a second channel">
 </p>
 
+<p align="center">
+  <a href="https://youtu.be/y04gl1faens"><img src="https://img.youtube.com/vi/y04gl1faens/maxresdefault.jpg" alt="Watch the demo (2:33)" width="560"></a><br>
+  <a href="https://youtu.be/y04gl1faens"><b>▶ Watch the demo</b></a> · 2:33
+</p>
+
 ---
 
 **Data on-call, not ML drift.** The alert is free text, the root cause is ranked and grounded in incidents you already solved, and the postmortem is filed *inside DataHub* — where the next investigation finds it. Built for the [Build with DataHub: The Agent Hackathon](https://datahub.devpost.com/), track *Agents That Do Real Work*.
